@@ -1,0 +1,2564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Al-Farhan Medical Foundation — Blood Donation Camp 2026</title>
+  <meta name="description" content="Join Al-Farhan Medical Foundation (Late Farhan Educational & Welfare Society) for the Blood Donation Camp on Sunday, 20 December 2026, from 10:00 AM to 10:00 PM at Younus Colony and Education Expo, Amm Khass Maidan. Contact: 9823277860.">
+
+  <!--
+    IMAGE FILES TO UPLOAD TO GITHUB (same folder as index.html):
+      1. logo.png      -> Original Al-Farhan Medical Foundation logo
+      2. poster-1.jpg  -> Classic cream & maroon Blood Donation Camp poster
+      3. poster-2.jpg  -> Red & white English/Urdu Blood Donation Camp poster
+  -->
+
+  <meta property="og:title" content="Al-Farhan Medical Foundation — Blood Donation Camp 2026">
+  <meta property="og:description" content="Every Drop Counts. Every Donation Saves Lives. Sunday, 20 December 2026 | 10:00 AM – 10:00 PM. Register online or call 9823277860.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="poster-2.jpg">
+
+  <link rel="icon" type="image/png" href="logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ========================================================================
+       1. DESIGN TOKENS & BASE RESET
+       ======================================================================== */
+    :root {
+      --color-red: #D71920;
+      --color-red-dark: #A80F18;
+      --color-white: #FFFFFF;
+      --color-offwhite: #F7F7F5;
+      --color-black: #171717;
+      --color-grey: #777777;
+      --color-text-muted: #525252;
+      --color-border: #D9D9D4;
+      --color-success-bg: #EDF7F0;
+      --color-success-border: #1B7A43;
+      --color-success-text: #14532D;
+      --color-error-bg: #FDF2F2;
+      --color-error-border: #D71920;
+      --color-error-text: #8C1116;
+
+      --font-display: "Barlow Condensed", "Oswald", Arial, sans-serif;
+      --font-heading: "Montserrat", Arial, sans-serif;
+      --font-body: "Inter", "Roboto", Arial, sans-serif;
+
+      --container-max: 1180px;
+      --header-height: 82px;
+      --radius-btn: 2px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-height) + 12px);
+      -webkit-text-size-adjust: 100%;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--color-black);
+      background-color: var(--color-white);
+      overflow-x: clip;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a,
+    button,
+    input,
+    select {
+      font-family: inherit;
+      touch-action: manipulation;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    address {
+      font-style: normal;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--color-red);
+      outline-offset: 2px;
+    }
+
+    .countdown-band :focus-visible,
+    .details-banner :focus-visible,
+    .contact-band :focus-visible,
+    .site-footer :focus-visible,
+    .lightbox :focus-visible {
+      outline-color: var(--color-white);
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -100%;
+      left: 16px;
+      z-index: 2000;
+      padding: 12px 18px;
+      background-color: var(--color-black);
+      color: var(--color-white);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      top: 12px;
+    }
+
+    /* ========================================================================
+       2. LAYOUT & TYPOGRAPHY PRIMITIVES
+       ======================================================================== */
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+
+    .section {
+      padding: 76px 0;
+    }
+
+    .section-white {
+      background-color: var(--color-white);
+    }
+
+    .section-offwhite {
+      background-color: var(--color-offwhite);
+      border-top: 1px solid var(--color-border);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .section-bordered-top {
+      border-top: 1px solid var(--color-border);
+    }
+
+    .section-header {
+      max-width: 740px;
+      margin-bottom: 44px;
+    }
+
+    .section-eyebrow {
+      margin: 0 0 10px;
+      font-family: var(--font-heading);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--color-red);
+    }
+
+    .section-heading {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4.4vw, 3.1rem);
+      font-weight: 700;
+      line-height: 1.04;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--color-black);
+    }
+
+    .body-lead {
+      margin: 18px 0 14px;
+      font-size: 1.1rem;
+      font-weight: 500;
+      line-height: 1.55;
+      color: var(--color-black);
+    }
+
+    .body-text {
+      margin: 0 0 14px;
+      font-size: 1rem;
+      line-height: 1.7;
+      color: var(--color-text-muted);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 12px 24px;
+      border-radius: var(--radius-btn);
+      border: 2px solid transparent;
+      font-family: var(--font-heading);
+      font-size: 0.84rem;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      text-decoration: none;
+      text-align: center;
+      cursor: pointer;
+      transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+    }
+
+    .btn:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+    }
+
+    .btn-full {
+      width: 100%;
+    }
+
+    .btn-primary {
+      background-color: var(--color-red);
+      color: var(--color-white);
+      border-color: var(--color-red);
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background-color: var(--color-red-dark);
+      border-color: var(--color-red-dark);
+    }
+
+    .btn-outline-dark {
+      background-color: var(--color-white);
+      color: var(--color-black);
+      border-color: var(--color-black);
+    }
+
+    .btn-outline-dark:hover:not(:disabled) {
+      background-color: var(--color-black);
+      color: var(--color-white);
+    }
+
+    .btn-white {
+      background-color: var(--color-white);
+      color: var(--color-red-dark);
+      border-color: var(--color-white);
+    }
+
+    .btn-white:hover:not(:disabled) {
+      background-color: var(--color-offwhite);
+      color: var(--color-black);
+      border-color: var(--color-offwhite);
+    }
+
+    .btn-outline-white {
+      background-color: transparent;
+      color: var(--color-white);
+      border-color: var(--color-white);
+    }
+
+    .btn-outline-white:hover:not(:disabled) {
+      background-color: var(--color-white);
+      color: var(--color-red-dark);
+    }
+
+    .text-action-btn {
+      padding: 4px 0;
+      border: 0;
+      background: none;
+      color: var(--color-red);
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      cursor: pointer;
+    }
+
+    .text-action-btn:hover {
+      color: var(--color-red-dark);
+    }
+
+    .asset-fallback {
+      padding: 24px 16px;
+      border: 1px dashed var(--color-grey);
+      background-color: var(--color-white);
+      text-align: center;
+      font-size: 0.86rem;
+      line-height: 1.55;
+      color: var(--color-text-muted);
+    }
+
+    .asset-fallback[hidden] {
+      display: none;
+    }
+
+    .asset-fallback strong {
+      display: block;
+      margin-bottom: 4px;
+      font-family: var(--font-heading);
+      font-size: 0.78rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--color-black);
+    }
+
+    .asset-fallback code {
+      padding: 2px 5px;
+      background-color: var(--color-offwhite);
+      color: var(--color-red-dark);
+      font-family: Consolas, Menlo, monospace;
+      font-size: 0.82rem;
+    }
+
+    /* ========================================================================
+       A. NAVIGATION BAR
+       ======================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: var(--color-white);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .site-header.is-scrolled {
+      border-bottom-color: var(--color-black);
+    }
+
+    .header-top-rule {
+      height: 4px;
+      background-color: var(--color-red);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 78px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+      text-decoration: none;
+    }
+
+    .brand-logo {
+      height: 54px;
+      width: auto;
+      flex-shrink: 0;
+      object-fit: contain;
+    }
+
+    .brand-logo[hidden] {
+      display: none;
+    }
+
+    .brand-name {
+      font-family: var(--font-heading);
+      font-size: 0.94rem;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--color-black);
+    }
+
+    .brand-sub {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--color-red);
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .nav-list {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .nav-link {
+      position: relative;
+      display: inline-block;
+      padding: 6px 0;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--color-black);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--color-red);
+    }
+
+    .nav-link.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      background-color: var(--color-red);
+    }
+
+    .btn-nav {
+      min-height: 40px;
+      padding: 9px 16px;
+      font-size: 0.78rem;
+      white-space: nowrap;
+    }
+
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 44px;
+      height: 44px;
+      padding: 9px;
+      flex-shrink: 0;
+      border: 1px solid var(--color-border);
+      background-color: var(--color-white);
+      cursor: pointer;
+    }
+
+    .nav-toggle-bar {
+      display: block;
+      width: 100%;
+      height: 2px;
+      background-color: var(--color-black);
+    }
+
+    /* ========================================================================
+       B. HERO SECTION (WITH EMBEDDED POSTER 2 IMAGE)
+       ======================================================================== */
+    .hero {
+      background-color: var(--color-white);
+      padding: 52px 0 64px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 0 18px;
+      font-family: var(--font-heading);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--color-red);
+    }
+
+    .rule-inline {
+      display: inline-block;
+      width: 28px;
+      height: 2px;
+      background-color: var(--color-red);
+      flex-shrink: 0;
+    }
+
+    .hero-title {
+      margin: 0 0 16px;
+      font-family: var(--font-display);
+      font-size: clamp(2.7rem, 6.2vw, 5.1rem);
+      font-weight: 700;
+      line-height: 0.96;
+      letter-spacing: 0.01em;
+      text-transform: uppercase;
+      color: var(--color-black);
+    }
+
+    .hero-subtitle {
+      margin: 0 0 28px;
+      font-family: var(--font-heading);
+      font-size: clamp(0.95rem, 1.6vw, 1.15rem);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1.45;
+      text-transform: uppercase;
+      color: var(--color-text-muted);
+    }
+
+    .hero-meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: stretch;
+      gap: 18px 28px;
+      margin-bottom: 30px;
+      padding: 18px 22px;
+      background-color: var(--color-offwhite);
+      border-top: 2px solid var(--color-red);
+      border-right: 1px solid var(--color-border);
+      border-bottom: 1px solid var(--color-border);
+      border-left: 1px solid var(--color-border);
+    }
+
+    .hero-meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .hero-meta-label {
+      font-family: var(--font-heading);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--color-text-muted);
+    }
+
+    .hero-meta-value {
+      font-family: var(--font-heading);
+      font-size: 1rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: var(--color-black);
+    }
+
+    .hero-meta-divider {
+      width: 1px;
+      background-color: var(--color-border);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .inline-poster-wrap {
+      width: 100%;
+      max-width: 420px;
+      justify-self: end;
+      min-width: 0;
+    }
+
+    .poster-frame {
+      margin: 0;
+      padding: 10px;
+      border: 1px solid var(--color-border);
+      background-color: var(--color-offwhite);
+    }
+
+    .poster-trigger {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: none;
+      cursor: zoom-in;
+    }
+
+    .poster-img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .poster-img[hidden] {
+      display: none;
+    }
+
+    .poster-caption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 8px;
+      font-size: 0.8rem;
+      color: var(--color-text-muted);
+    }
+
+    /* ========================================================================
+       C. COUNTDOWN SECTION
+       ======================================================================== */
+    .countdown-band {
+      background-color: var(--color-black);
+      color: var(--color-white);
+      padding: 36px 0;
+      border-top: 3px solid var(--color-red);
+    }
+
+    .countdown-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px 36px;
+    }
+
+    .countdown-kicker {
+      margin: 0 0 4px;
+      font-family: var(--font-heading);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--color-white);
+    }
+
+    .countdown-sub {
+      margin: 0;
+      font-size: 0.88rem;
+      color: #CFCFCB;
+    }
+
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(76px, 1fr));
+      gap: 12px;
+    }
+
+    .countdown-unit {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 12px 14px;
+      border: 1px solid #3A3A3A;
+      background-color: #1F1F1F;
+      text-align: center;
+      min-width: 0;
+    }
+
+    .countdown-value {
+      font-family: var(--font-display);
+      font-size: clamp(1.55rem, 4.5vw, 2.35rem);
+      font-weight: 700;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+      color: var(--color-white);
+    }
+
+    .countdown-name {
+      margin-top: 6px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #CFCFCB;
+    }
+
+    .countdown-status {
+      margin: 0;
+      font-family: var(--font-heading);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--color-white);
+      border-left: 3px solid var(--color-red);
+      padding-left: 14px;
+    }
+
+    /* ========================================================================
+       D. ABOUT THE NGO & CAMP
+       ======================================================================== */
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.9fr);
+      gap: 44px;
+      align-items: start;
+    }
+
+    .ngo-highlights {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 26px;
+    }
+
+    .ngo-highlight-box {
+      padding: 18px 20px;
+      background-color: var(--color-white);
+      border: 1px solid var(--color-border);
+      border-left: 3px solid var(--color-red);
+    }
+
+    .ngo-highlight-title {
+      margin: 0 0 6px;
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--color-black);
+    }
+
+    .ngo-highlight-text {
+      margin: 0;
+      font-size: 0.92rem;
+      line-height: 1.55;
+      color: var(--color-text-muted);
+    }
+
+    .about-identity-panel {
+      border: 1px solid var(--color-border);
+      border-top: 3px solid var(--color-red);
+      background-color: var(--color-white);
+      padding: 28px 24px;
+    }
+
+    .identity-logo-box {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    .identity-logo {
+      height: 112px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .identity-logo[hidden] {
+      display: none;
+    }
+
+    .identity-header {
+      text-align: center;
+      padding-bottom: 18px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .identity-label {
+      margin: 0 0 6px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--color-red);
+    }
+
+    .identity-name {
+      margin: 0 0 4px;
+      font-family: var(--font-heading);
+      font-size: 1rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      color: var(--color-black);
+    }
+
+    .identity-parent {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--color-text-muted);
+    }
+
+    .ngo-facts {
+      margin: 0;
+    }
+
+    .ngo-fact-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 9px 0;
+      border-bottom: 1px solid var(--color-offwhite);
+      font-size: 0.88rem;
+    }
+
+    .ngo-fact-row:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .ngo-fact-row dt {
+      font-weight: 600;
+      color: var(--color-text-muted);
+    }
+
+    .ngo-fact-row dd {
+      margin: 0;
+      font-weight: 700;
+      color: var(--color-black);
+      text-align: right;
+    }
+
+    /* ========================================================================
+       E. WHY DONATE BLOOD
+       ======================================================================== */
+    .reasons-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 2px solid var(--color-black);
+      border-left: 1px solid var(--color-border);
+    }
+
+    .reason-block {
+      padding: 28px 24px;
+      border-right: 1px solid var(--color-border);
+      border-bottom: 1px solid var(--color-border);
+      background-color: var(--color-white);
+    }
+
+    .reason-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+    }
+
+    .reason-icon {
+      color: var(--color-red);
+      flex-shrink: 0;
+    }
+
+    .reason-num {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--color-grey);
+    }
+
+    .reason-title {
+      margin: 0 0 10px;
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--color-black);
+    }
+
+    .reason-text {
+      margin: 0;
+      font-size: 0.94rem;
+      line-height: 1.6;
+      color: var(--color-text-muted);
+    }
+
+    /* ========================================================================
+       F. DONOR REGISTRATION SECTION (WITH EMBEDDED POSTER 1 IMAGE)
+       ======================================================================== */
+    .register-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 44px;
+      align-items: start;
+    }
+
+    .register-card {
+      background-color: var(--color-white);
+      border: 1px solid var(--color-black);
+      border-top: 4px solid var(--color-red);
+      padding: 36px 32px;
+    }
+
+    .register-intro {
+      margin: 12px 0 24px;
+      font-size: 0.96rem;
+      color: var(--color-text-muted);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-field-full {
+      grid-column: 1 / -1;
+    }
+
+    .form-label {
+      font-family: var(--font-heading);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-black);
+    }
+
+    .form-label .req {
+      color: var(--color-red);
+    }
+
+    .form-input,
+    .form-select {
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 14px;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-btn);
+      background-color: var(--color-white);
+      color: var(--color-black);
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+
+    .form-input:focus,
+    .form-select:focus {
+      outline: 2px solid var(--color-red);
+      outline-offset: 0;
+      border-color: var(--color-red);
+    }
+
+    .form-help {
+      margin: 4px 0 0;
+      font-size: 0.8rem;
+      color: var(--color-text-muted);
+    }
+
+    .form-feedback {
+      margin-top: 18px;
+      padding: 14px 16px;
+      border: 1px solid transparent;
+      font-size: 0.94rem;
+      font-weight: 500;
+    }
+
+    .form-feedback[hidden] {
+      display: none;
+    }
+
+    .form-feedback.is-success {
+      background-color: var(--color-success-bg);
+      border-color: var(--color-success-border);
+      color: var(--color-success-text);
+    }
+
+    .form-feedback.is-error {
+      background-color: var(--color-error-bg);
+      border-color: var(--color-error-border);
+      color: var(--color-error-text);
+    }
+
+    .register-poster-wrap {
+      width: 100%;
+      max-width: 440px;
+      justify-self: end;
+    }
+
+    /* ========================================================================
+       G. EVENT INFORMATION
+       ======================================================================== */
+    .details-shell {
+      display: grid;
+      grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+      border: 1px solid var(--color-black);
+    }
+
+    .details-banner {
+      background-color: var(--color-red);
+      color: var(--color-white);
+      padding: 40px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .details-banner-eyebrow {
+      margin: 0 0 10px;
+      font-family: var(--font-heading);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #FCE9EA;
+    }
+
+    .details-banner-heading {
+      margin: 0 0 14px;
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 3.6vw, 2.9rem);
+      font-weight: 700;
+      line-height: 1.02;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    .details-banner-note {
+      margin: 0 0 28px;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: var(--color-white);
+    }
+
+    .details-list {
+      margin: 0;
+      background-color: var(--color-white);
+    }
+
+    .details-row {
+      display: grid;
+      grid-template-columns: 160px minmax(0, 1fr);
+      gap: 16px;
+      padding: 20px 32px;
+      border-bottom: 1px solid var(--color-border);
+      align-items: baseline;
+    }
+
+    .details-row:last-child {
+      border-bottom: 0;
+    }
+
+    .details-term {
+      font-family: var(--font-heading);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-red);
+    }
+
+    .details-value {
+      margin: 0;
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--color-black);
+      word-break: break-word;
+    }
+
+    .inline-tel-link {
+      text-decoration: underline;
+      text-decoration-color: var(--color-red);
+      text-underline-offset: 3px;
+    }
+
+    .inline-tel-link:hover {
+      color: var(--color-red);
+    }
+
+    /* ========================================================================
+       H. LOCATIONS
+       ======================================================================== */
+    .locations-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 32px;
+    }
+
+    .location-panel {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      background-color: var(--color-white);
+      border: 1px solid var(--color-border);
+      border-top: 3px solid var(--color-red);
+    }
+
+    .location-header {
+      padding: 28px 28px 20px;
+    }
+
+    .location-badge {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 4px 10px;
+      background-color: var(--color-black);
+      color: var(--color-white);
+      font-family: var(--font-heading);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+    }
+
+    .location-title {
+      margin: 0 0 10px;
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--color-black);
+    }
+
+    .location-address {
+      margin-bottom: 10px;
+      font-size: 1rem;
+      font-weight: 500;
+      line-height: 1.55;
+      color: var(--color-black);
+      word-break: break-word;
+    }
+
+    .location-hours {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--color-text-muted);
+    }
+
+    .location-map-wrap {
+      width: 100%;
+      border-top: 1px solid var(--color-border);
+      border-bottom: 1px solid var(--color-border);
+      background-color: var(--color-offwhite);
+      margin-top: auto;
+    }
+
+    .location-map-wrap iframe {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: 260px;
+      border: 0;
+    }
+
+    .location-actions {
+      padding: 20px 28px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .location-map-link {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--color-black);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .location-map-link:hover {
+      color: var(--color-red);
+    }
+
+    /* ========================================================================
+       I. CONTACT SECTION
+       ======================================================================== */
+    .contact-band {
+      background-color: var(--color-red);
+      color: var(--color-white);
+      padding: 72px 0;
+      text-align: center;
+    }
+
+    .contact-inner {
+      max-width: 760px;
+    }
+
+    .contact-eyebrow {
+      margin: 0 0 12px;
+      font-family: var(--font-heading);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #FCE9EA;
+    }
+
+    .contact-heading {
+      margin: 0 0 14px;
+      font-family: var(--font-display);
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    .contact-text {
+      margin: 0 0 18px;
+      font-size: 1.05rem;
+      line-height: 1.6;
+      color: var(--color-white);
+    }
+
+    .contact-number {
+      margin: 0 0 30px;
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 5vw, 2.75rem);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+
+    .contact-number a {
+      text-decoration: none;
+      border-bottom: 2px solid rgba(255, 255, 255, 0.75);
+      padding-bottom: 2px;
+    }
+
+    .contact-number a:hover {
+      border-bottom-color: var(--color-white);
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    /* ========================================================================
+       J. FOOTER
+       ======================================================================== */
+    .site-footer {
+      background-color: var(--color-black);
+      color: var(--color-white);
+      padding-top: 56px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) minmax(0, 1fr);
+      gap: 40px;
+      padding-bottom: 48px;
+    }
+
+    .footer-logo-backing {
+      display: inline-block;
+      padding: 8px 10px;
+      background-color: var(--color-white);
+      margin-bottom: 16px;
+    }
+
+    .footer-logo-backing[hidden] {
+      display: none;
+    }
+
+    .footer-logo {
+      height: 58px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .footer-org {
+      margin: 0 0 4px;
+      font-family: var(--font-heading);
+      font-size: 0.92rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+    }
+
+    .footer-heading {
+      margin: 0 0 14px;
+      font-family: var(--font-heading);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #E0E0DC;
+    }
+
+    .footer-meta {
+      margin: 0 0 6px;
+      font-size: 0.92rem;
+      color: #CFCFCB;
+    }
+
+    .footer-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-size: 0.92rem;
+      color: #CFCFCB;
+    }
+
+    .footer-list li {
+      margin-bottom: 8px;
+    }
+
+    .footer-link {
+      color: var(--color-white);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .footer-link:hover {
+      color: #FCA5A5;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid #2E2E2E;
+      padding: 18px 0;
+    }
+
+    .footer-bottom-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 24px;
+    }
+
+    .footer-bottom p {
+      margin: 0;
+      font-size: 0.86rem;
+      color: #B5B5B0;
+    }
+
+    .footer-credit span {
+      color: var(--color-white);
+      font-weight: 600;
+    }
+
+    /* ========================================================================
+       SIMPLE IMAGE ZOOM LIGHTBOX
+       ======================================================================== */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 3000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .lightbox[hidden] {
+      display: none;
+    }
+
+    .lightbox-backdrop {
+      position: absolute;
+      inset: 0;
+      background-color: rgba(23, 23, 23, 0.94);
+    }
+
+    .lightbox-dialog {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: min(94vw, 900px);
+      max-height: 94vh;
+      max-height: 94dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+    }
+
+    .lightbox-close {
+      min-height: 44px;
+      padding: 8px 16px;
+      border: 1px solid var(--color-white);
+      background-color: var(--color-black);
+      color: var(--color-white);
+      font-family: var(--font-heading);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .lightbox-close:hover {
+      background-color: var(--color-red);
+      border-color: var(--color-red);
+    }
+
+    .lightbox-media {
+      width: 100%;
+      overflow: auto;
+      -webkit-overflow-scrolling: touch;
+      max-height: calc(94vh - 64px);
+      max-height: calc(94dvh - 64px);
+      border: 1px solid #404040;
+      background-color: var(--color-black);
+    }
+
+    .lightbox-media img {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      max-height: calc(94vh - 68px);
+      max-height: calc(94dvh - 68px);
+      margin: 0 auto;
+      object-fit: contain;
+    }
+
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    /* ========================================================================
+       RESPONSIVE BREAKPOINTS
+       ======================================================================== */
+    @media (max-width: 1080px) {
+      .reasons-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 960px) {
+      .nav-toggle {
+        display: flex;
+      }
+
+      .site-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
+        padding: 14px 24px 22px;
+        background-color: var(--color-white);
+        border-top: 1px solid var(--color-border);
+        border-bottom: 2px solid var(--color-black);
+      }
+
+      .site-nav.is-open {
+        display: flex;
+      }
+
+      .nav-list {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+      }
+
+      .nav-link {
+        display: block;
+        padding: 13px 0;
+        border-bottom: 1px solid var(--color-offwhite);
+        font-size: 0.96rem;
+      }
+
+      .nav-link.active::after {
+        display: none;
+      }
+
+      .btn-nav {
+        width: 100%;
+        min-height: 46px;
+      }
+
+      .hero-grid,
+      .about-grid,
+      .register-grid,
+      .details-shell,
+      .locations-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .inline-poster-wrap,
+      .register-poster-wrap {
+        max-width: 460px;
+        justify-self: start;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+
+      .section {
+        padding: 52px 0;
+      }
+
+      .hero {
+        padding: 32px 0 44px;
+      }
+
+      .hero-grid,
+      .register-grid,
+      .about-grid {
+        gap: 30px;
+      }
+
+      .brand {
+        gap: 10px;
+      }
+
+      .brand-logo {
+        height: 44px;
+      }
+
+      .brand-name {
+        font-size: 0.82rem;
+      }
+
+      .brand-sub {
+        font-size: 0.62rem;
+      }
+
+      .hero-meta-strip {
+        padding: 16px;
+        gap: 14px;
+      }
+
+      .hero-meta-divider {
+        display: none;
+      }
+
+      .hero-actions .btn,
+      .contact-actions .btn {
+        width: 100%;
+      }
+
+      .inline-poster-wrap,
+      .register-poster-wrap {
+        max-width: 100%;
+      }
+
+      .countdown-band {
+        padding: 28px 0;
+      }
+
+      .countdown-grid {
+        width: 100%;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 6px;
+      }
+
+      .countdown-unit {
+        padding: 10px 4px;
+      }
+
+      .countdown-name {
+        font-size: 0.62rem;
+        letter-spacing: 0.04em;
+      }
+
+      .ngo-highlights,
+      .form-grid,
+      .reasons-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .register-card {
+        padding: 24px 18px;
+      }
+
+      .details-banner {
+        padding: 32px 22px;
+      }
+
+      .details-row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+        padding: 16px 22px;
+      }
+
+      .location-header,
+      .location-actions {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+
+      .location-map-wrap iframe {
+        height: 230px;
+      }
+
+      .footer-bottom-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .brand-logo {
+        height: 38px;
+      }
+
+      .brand-name {
+        font-size: 0.74rem;
+      }
+
+      .brand-sub {
+        font-size: 0.56rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- A. NAVIGATION BAR -->
+  <header class="site-header" id="site-header">
+    <div class="header-top-rule" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Al-Farhan Medical Foundation Home">
+        <img
+          src="logo.png"
+          alt="Al-Farhan Medical Foundation Official Logo"
+          class="brand-logo"
+          data-logo-img
+        >
+        <span class="brand-name">AL-FARHAN<br><span class="brand-sub">MEDICAL FOUNDATION</span></span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="site-nav" id="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About NGO</a></li>
+          <li><a href="#why-donate" class="nav-link">Why Donate</a></li>
+          <li><a href="#event-details" class="nav-link">Event Details</a></li>
+          <li><a href="#locations" class="nav-link">Locations</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#register" class="btn btn-primary btn-nav">REGISTER NOW</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- B. HERO SECTION (POSTER 2 EMBEDDED AS IMAGE) -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-eyebrow">
+            <span class="rule-inline" aria-hidden="true"></span>
+            AL-FARHAN MEDICAL FOUNDATION &bull; AURANGABAD
+          </p>
+          <h1 class="hero-title" id="hero-title">BLOOD DONATION<br>CAMP 2026</h1>
+          <p class="hero-subtitle">EVERY DROP COUNTS. EVERY DONATION SAVES LIVES.</p>
+
+          <div class="hero-meta-strip" aria-label="Event date and timing">
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">DATE &amp; DAY</span>
+              <strong class="hero-meta-value">20 DECEMBER 2026 | SUNDAY</strong>
+            </div>
+            <div class="hero-meta-divider" aria-hidden="true"></div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">TIMING</span>
+              <strong class="hero-meta-value">10:00 AM – 10:00 PM</strong>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#register" class="btn btn-primary">REGISTER TO DONATE</a>
+            <a href="#locations" class="btn btn-outline-dark">VIEW LOCATIONS</a>
+          </div>
+        </div>
+
+        <div class="inline-poster-wrap">
+          <figure class="poster-frame">
+            <button
+              type="button"
+              class="poster-trigger"
+              data-zoom-src="poster-2.jpg"
+              data-zoom-alt="Al-Farhan Medical Foundation Blood Donation Camp 2026 English and Urdu Poster"
+              aria-label="View enlarged Blood Donation Camp 2026 poster"
+            >
+              <img
+                src="poster-2.jpg"
+                alt="Al-Farhan Medical Foundation Blood Donation Camp 2026 red and white poster — Sunday, 20 December 2026, 10 am to 10 pm"
+                class="poster-img"
+                data-watch-img="poster-2-fallback"
+                loading="eager"
+              >
+            </button>
+            <div class="asset-fallback" id="poster-2-fallback" hidden>
+              <strong>Upload Poster Image</strong>
+              Place <code>poster-2.jpg</code> in the same folder as <code>index.html</code>.
+            </div>
+            <figcaption class="poster-caption">
+              <span>Blood Donation Camp 2026</span>
+              <button
+                type="button"
+                class="text-action-btn"
+                data-zoom-src="poster-2.jpg"
+                data-zoom-alt="Al-Farhan Medical Foundation Blood Donation Camp 2026 English and Urdu Poster"
+              >
+                Tap to zoom
+              </button>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. COUNTDOWN -->
+    <section class="countdown-band" id="countdown" aria-labelledby="countdown-label">
+      <div class="container countdown-inner">
+        <div class="countdown-header">
+          <p class="countdown-kicker" id="countdown-label">COUNTDOWN TO 20 DECEMBER 2026</p>
+          <p class="countdown-sub">Sunday &bull; 10:00 AM – 10:00 PM (Local Time)</p>
+        </div>
+
+        <div class="countdown-grid" id="countdown-grid" role="timer" aria-live="off">
+          <div class="countdown-unit">
+            <span class="countdown-value" id="countdown-days">00</span>
+            <span class="countdown-name">Days</span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-value" id="countdown-hours">00</span>
+            <span class="countdown-name">Hours</span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-value" id="countdown-minutes">00</span>
+            <span class="countdown-name">Minutes</span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-value" id="countdown-seconds">00</span>
+            <span class="countdown-name">Seconds</span>
+          </div>
+        </div>
+
+        <p class="countdown-status" id="countdown-status" role="status" aria-live="polite" hidden></p>
+      </div>
+    </section>
+
+    <!-- D. ABOUT THE NGO & THE BLOOD DONATION CAMP -->
+    <section class="section section-offwhite" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-main">
+          <p class="section-eyebrow">ABOUT THE NGO</p>
+          <h2 class="section-heading" id="about-heading">A SMALL ACT. A LIFE-CHANGING IMPACT.</h2>
+          <p class="body-lead">
+            Al-Farhan Medical Foundation operates under the Late Farhan Educational &amp; Welfare Society, a registered charitable trust serving Aurangabad (Chhatrapati Sambhajinagar), Maharashtra since 2012.
+          </p>
+          <p class="body-text">
+            Dedicated to community healthcare and social welfare, the foundation supports patients and families in medical need and organises annual city-wide Mega Blood Donation Camps. In December 2023, the foundation's multi-venue camp brought together 801 voluntary blood donors across the city, continuing with its December 2024 Mega Blood Donation Camp and ongoing welfare outreach.
+          </p>
+          <p class="body-text">
+            In addition to blood donation and medical assistance, Al-Farhan Medical Foundation actively collaborates with local civic and charitable organisations—including participating in Aurangabad's <em>Network for Impact: NGO Meet</em> at Education Expo—and hosts youth community engagements across the city.
+          </p>
+
+          <div class="ngo-highlights">
+            <div class="ngo-highlight-box">
+              <h3 class="ngo-highlight-title">Medical Welfare</h3>
+              <p class="ngo-highlight-text">Supporting underprivileged patients and families in Aurangabad with essential healthcare aid and voluntary blood drives.</p>
+            </div>
+            <div class="ngo-highlight-box">
+              <h3 class="ngo-highlight-title">Mega Blood Camps</h3>
+              <p class="ngo-highlight-text">Consistent community participation across multiple city venues, including 801 donors recorded in its 2023 camp.</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="about-identity-panel" aria-label="NGO registration profile">
+          <div class="identity-logo-box">
+            <img
+              src="logo.png"
+              alt="Official Emblem of Late Farhan Educational & Welfare Society, Aurangabad"
+              class="identity-logo"
+              data-logo-img
+              loading="lazy"
+            >
+            <div class="asset-fallback" id="about-logo-fallback" hidden>
+              <strong>Upload Logo Image</strong>
+              Place <code>logo.png</code> next to <code>index.html</code>.
+            </div>
+          </div>
+
+          <div class="identity-header">
+            <p class="identity-label">REGISTERED CHARITABLE NGO</p>
+            <p class="identity-name">AL-FARHAN MEDICAL FOUNDATION</p>
+            <p class="identity-parent">Late Farhan Educational &amp; Welfare Society</p>
+          </div>
+
+          <dl class="ngo-facts">
+            <div class="ngo-fact-row">
+              <dt>Established</dt>
+              <dd>2012</dd>
+            </div>
+            <div class="ngo-fact-row">
+              <dt>Society Reg. No.</dt>
+              <dd>MAHA-972/12</dd>
+            </div>
+            <div class="ngo-fact-row">
+              <dt>CSR Reg. No.</dt>
+              <dd>CSR00051981</dd>
+            </div>
+            <div class="ngo-fact-row">
+              <dt>Entity Type</dt>
+              <dd>Registered Trust</dd>
+            </div>
+            <div class="ngo-fact-row">
+              <dt>City</dt>
+              <dd>Aurangabad (431001)</dd>
+            </div>
+            <div class="ngo-fact-row">
+              <dt>Helpline</dt>
+              <dd><a href="tel:9823277860" class="inline-tel-link">9823277860</a></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- E. WHY DONATE BLOOD? -->
+    <section class="section section-white" id="why-donate" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">WHY DONATE BLOOD</p>
+          <h2 class="section-heading" id="why-heading">WHY YOUR DONATION MATTERS</h2>
+        </div>
+
+        <div class="reasons-grid">
+          <article class="reason-block">
+            <div class="reason-top">
+              <svg class="reason-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
+                <path d="M12 20.5s-7.5-4.7-9.2-9.2C1.7 8.2 3.5 5 6.8 5c2 0 3.4 1 4.2 2.2C11.8 6 13.2 5 15.2 5c3.3 0 5.1 3.2 4 6.3-1.7 4.5-7.2 9.2-7.2 9.2Z"/>
+                <path d="M6.5 12h2.3l1.2-2.2 1.8 4.4 1.3-2.2h2.4"/>
+              </svg>
+              <span class="reason-num" aria-hidden="true">01</span>
+            </div>
+            <h3 class="reason-title">Save Lives</h3>
+            <p class="reason-text">Blood donations help patients who need blood during medical treatment and emergencies.</p>
+          </article>
+
+          <article class="reason-block">
+            <div class="reason-top">
+              <svg class="reason-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18"/>
+                <path d="M12 8v8M8 12h8"/>
+              </svg>
+              <span class="reason-num" aria-hidden="true">02</span>
+            </div>
+            <h3 class="reason-title">Support Patients</h3>
+            <p class="reason-text">Donated blood supports people undergoing medical procedures and ongoing healthcare.</p>
+          </article>
+
+          <article class="reason-block">
+            <div class="reason-top">
+              <svg class="reason-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
+                <circle cx="9" cy="8" r="3"/>
+                <path d="M3 19c0-3 2.7-5 6-5s6 2 6 5"/>
+                <circle cx="17" cy="9" r="2.2"/>
+                <path d="M17 14.5c2.2 0 4 1.5 4 4.5"/>
+              </svg>
+              <span class="reason-num" aria-hidden="true">03</span>
+            </div>
+            <h3 class="reason-title">Help Your Community</h3>
+            <p class="reason-text">Voluntary blood donation strengthens the availability of blood for patients in need.</p>
+          </article>
+
+          <article class="reason-block">
+            <div class="reason-top">
+              <svg class="reason-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
+                <path d="M3 11v3h4l8 5V6L7 11H3Z"/>
+                <path d="M18.5 9.5a4 4 0 0 1 0 6"/>
+                <path d="M7 14v5"/>
+              </svg>
+              <span class="reason-num" aria-hidden="true">04</span>
+            </div>
+            <h3 class="reason-title">Spread Awareness</h3>
+            <p class="reason-text">Encourage family, friends, and neighbours to understand the importance of voluntary blood donation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. DONOR REGISTRATION (CONNECTED TO FIREBASE RTDB + POSTER 1 EMBEDDED AS IMAGE) -->
+    <section class="section section-offwhite" id="register" aria-labelledby="register-heading">
+      <div class="container register-grid">
+        <div class="register-card">
+          <p class="section-eyebrow">ONLINE DONOR REGISTRATION</p>
+          <h2 class="section-heading" id="register-heading">REGISTER FOR THE CAMP</h2>
+          <p class="register-intro">
+            Let Al-Farhan Medical Foundation know you are coming on Sunday, 20 December 2026 so our team can welcome you smoothly at either venue.
+          </p>
+
+          <form id="donor-registration-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field form-field-full">
+                <label class="form-label" for="donor-name">Full Name <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="donor-name"
+                  name="name"
+                  class="form-input"
+                  placeholder="Enter your full name"
+                  autocomplete="name"
+                  maxlength="80"
+                  required
+                >
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="donor-phone">Phone Number <span class="req">*</span></label>
+                <input
+                  type="tel"
+                  id="donor-phone"
+                  name="phone"
+                  class="form-input"
+                  placeholder="10-digit mobile number"
+                  autocomplete="tel"
+                  inputmode="numeric"
+                  maxlength="15"
+                  required
+                >
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="donor-blood-group">Blood Group (Optional)</label>
+                <select id="donor-blood-group" name="bloodGroup" class="form-select">
+                  <option value="Not Specified">Select if known</option>
+                  <option value="A+">A+</option>
+                  <option value="A-">A-</option>
+                  <option value="B+">B+</option>
+                  <option value="B-">B-</option>
+                  <option value="AB+">AB+</option>
+                  <option value="AB-">AB-</option>
+                  <option value="O+">O+</option>
+                  <option value="O-">O-</option>
+                </select>
+              </div>
+
+              <div class="form-field form-field-full">
+                <label class="form-label" for="donor-location">Preferred Camp Location <span class="req">*</span></label>
+                <select id="donor-location" name="location" class="form-select" required>
+                  <option value="Younus Colony">Location 1 — Younus Colony, Kat Kat Gate Road</option>
+                  <option value="Education Expo">Location 2 — Education Expo, Amm Khass Maidan</option>
+                </select>
+              </div>
+
+              <div class="form-field form-field-full">
+                <button type="submit" id="register-submit-btn" class="btn btn-primary btn-full">
+                  CONFIRM MY ATTENDANCE
+                </button>
+                <p class="form-help">Walk-in donors are also welcome on 20 December 2026 between 10:00 AM and 10:00 PM.</p>
+              </div>
+            </div>
+
+            <div id="form-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+
+        <div class="register-poster-wrap">
+          <figure class="poster-frame">
+            <button
+              type="button"
+              class="poster-trigger"
+              data-zoom-src="poster-1.jpg"
+              data-zoom-alt="Al-Farhan Medical Foundation Blood Donation Camp 2026 Classic Poster"
+              aria-label="View enlarged Classic Blood Donation Camp 2026 poster"
+            >
+              <img
+                src="poster-1.jpg"
+                alt="Al-Farhan Medical Foundation Blood Donation Camp 2026 classic poster showing 20 December 2026, 10 AM to 10 PM, both Aurangabad locations, and contact 9823277860"
+                class="poster-img"
+                data-watch-img="poster-1-fallback"
+                loading="lazy"
+                decoding="async"
+              >
+            </button>
+            <div class="asset-fallback" id="poster-1-fallback" hidden>
+              <strong>Upload Poster Image</strong>
+              Place <code>poster-1.jpg</code> in the same folder as <code>index.html</code>.
+            </div>
+            <figcaption class="poster-caption">
+              <span>Event Announcement</span>
+              <button
+                type="button"
+                class="text-action-btn"
+                data-zoom-src="poster-1.jpg"
+                data-zoom-alt="Al-Farhan Medical Foundation Blood Donation Camp 2026 Classic Poster"
+              >
+                Tap to zoom
+              </button>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. EVENT INFORMATION -->
+    <section class="section section-white" id="event-details" aria-labelledby="details-heading">
+      <div class="container">
+        <div class="details-shell">
+          <div class="details-banner">
+            <p class="details-banner-eyebrow">AL-FARHAN MEDICAL FOUNDATION</p>
+            <h2 class="details-banner-heading" id="details-heading">EVENT INFORMATION</h2>
+            <p class="details-banner-note">Mark your calendar and visit either donation venue between 10 AM and 10 PM.</p>
+            <a href="tel:9823277860" class="btn btn-white">CALL 9823277860</a>
+          </div>
+
+          <dl class="details-list">
+            <div class="details-row">
+              <dt class="details-term">Organiser</dt>
+              <dd class="details-value">Al-Farhan Medical Foundation</dd>
+            </div>
+            <div class="details-row">
+              <dt class="details-term">Event</dt>
+              <dd class="details-value">Blood Donation Camp</dd>
+            </div>
+            <div class="details-row">
+              <dt class="details-term">Date</dt>
+              <dd class="details-value">20 December 2026</dd>
+            </div>
+            <div class="details-row">
+              <dt class="details-term">Day</dt>
+              <dd class="details-value">Sunday</dd>
+            </div>
+            <div class="details-row">
+              <dt class="details-term">Timing</dt>
+              <dd class="details-value">10 AM – 10 PM</dd>
+            </div>
+            <div class="details-row">
+              <dt class="details-term">Contact</dt>
+              <dd class="details-value"><a href="tel:9823277860" class="inline-tel-link">9823277860</a></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. LOCATIONS -->
+    <section class="section section-offwhite" id="locations" aria-labelledby="locations-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">DONATION VENUES</p>
+          <h2 class="section-heading" id="locations-heading">BLOOD DONATION CAMP LOCATIONS</h2>
+        </div>
+
+        <div class="locations-grid">
+          <article class="location-panel">
+            <div class="location-header">
+              <span class="location-badge">LOCATION 1</span>
+              <h3 class="location-title">Younus Colony</h3>
+              <address class="location-address">
+                1 Younus Colony, Kat Kat Gate Road, Near Motiwala Function Hall, Aurangabad.
+              </address>
+              <p class="location-hours">Sunday, 20 December 2026 &bull; 10:00 AM – 10:00 PM</p>
+            </div>
+
+            <div class="location-map-wrap">
+              <iframe
+                title="Map showing Younus Colony Blood Donation Camp location"
+                src="https://maps.google.com/maps?q=1+Younus+Colony%2C+Kat+Kat+Gate+Road%2C+Near+Motiwala+Function+Hall%2C+Aurangabad&amp;t=m&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+
+            <div class="location-actions">
+              <a
+                href="https://www.google.com/maps/dir/?api=1&amp;destination=1+Younus+Colony%2C+Kat+Kat+Gate+Road%2C+Near+Motiwala+Function+Hall%2C+Aurangabad"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-full"
+              >
+                GET DIRECTIONS
+              </a>
+              <a
+                href="https://www.google.com/maps/search/?api=1&amp;query=1+Younus+Colony%2C+Kat+Kat+Gate+Road%2C+Near+Motiwala+Function+Hall%2C+Aurangabad"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="location-map-link"
+              >
+                Open in Google Maps &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="location-panel">
+            <div class="location-header">
+              <span class="location-badge">LOCATION 2</span>
+              <h3 class="location-title">Education Expo</h3>
+              <address class="location-address">
+                Amm Khass Maidan, Opposite Jama Masjid.
+              </address>
+              <p class="location-hours">Sunday, 20 December 2026 &bull; 10:00 AM – 10:00 PM</p>
+            </div>
+
+            <div class="location-map-wrap">
+              <iframe
+                title="Map showing Education Expo, Amm Khass Maidan Blood Donation Camp location"
+                src="https://maps.google.com/maps?q=Amm+Khass+Maidan%2C+Opposite+Jama+Masjid%2C+Aurangabad&amp;t=m&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+
+            <div class="location-actions">
+              <a
+                href="https://www.google.com/maps/dir/?api=1&amp;destination=Amm+Khass+Maidan%2C+Opposite+Jama+Masjid%2C+Aurangabad"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-full"
+              >
+                GET DIRECTIONS
+              </a>
+              <a
+                href="https://www.google.com/maps/search/?api=1&amp;query=Amm+Khass+Maidan%2C+Opposite+Jama+Masjid%2C+Aurangabad"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="location-map-link"
+              >
+                Open in Google Maps &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- I. CONTACT SECTION -->
+    <section class="contact-band" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-inner">
+        <p class="contact-eyebrow">AL-FARHAN MEDICAL FOUNDATION &bull; 20 DECEMBER 2026</p>
+        <h2 class="contact-heading" id="contact-heading">HAVE QUESTIONS? GET IN TOUCH.</h2>
+        <p class="contact-text">
+          For event timings, venue details, or general enquiries about the Blood Donation Camp, call or message us directly.
+        </p>
+        <p class="contact-number">
+          <a href="tel:9823277860">9823277860</a>
+        </p>
+        <div class="contact-actions">
+          <a href="tel:9823277860" class="btn btn-white">CALL NOW</a>
+          <a
+            href="https://wa.me/919823277860"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline-white"
+          >
+            WHATSAPP US
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- J. FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-logo-backing" id="footer-logo-backing">
+          <img
+            src="logo.png"
+            alt="Al-Farhan Medical Foundation Logo"
+            class="footer-logo"
+            data-logo-img
+            loading="lazy"
+          >
+        </div>
+        <p class="footer-org">AL-FARHAN MEDICAL FOUNDATION</p>
+        <p class="footer-meta">Late Farhan Educational &amp; Welfare Society</p>
+        <p class="footer-meta">Reg. No. MAHA-972/12 &bull; CSR00051981</p>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Event Details</h3>
+        <p class="footer-meta">Blood Donation Camp 2026</p>
+        <p class="footer-meta">20 December 2026 (Sunday)</p>
+        <p class="footer-meta">10 AM – 10 PM</p>
+        <p class="footer-meta">Contact: <a href="tel:9823277860" class="footer-link">9823277860</a></p>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Event Locations</h3>
+        <ul class="footer-list">
+          <li>Younus Colony, Aurangabad.</li>
+          <li>Education Expo, Amm Khass Maidan.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Al-Farhan Medical Foundation. All rights reserved.</p>
+        <p class="footer-credit">Developed by <span>Ayaan Patel</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SIMPLE IMAGE ZOOM LIGHTBOX -->
+  <div
+    class="lightbox"
+    id="image-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Enlarged poster image"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close enlarged image">
+        Close &times;
+      </button>
+      <div class="lightbox-media">
+        <img id="lightbox-image" src="poster-2.jpg" alt="Enlarged poster">
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* ========================================================================
+       AL-FARHAN MEDICAL FOUNDATION — BLOOD DONATION CAMP 2026
+       Developed by Ayaan Patel
+       ======================================================================== */
+    (function () {
+      "use strict";
+
+      /* ----------------------------------------------------------------------
+         1. FIREBASE REALTIME DATABASE CONNECTION
+         ---------------------------------------------------------------------- */
+      const FIREBASE_DB_URL = "https://al-farhan-medical-foundation-default-rtdb.firebaseio.com";
+      const REGISTRATIONS_ENDPOINT = FIREBASE_DB_URL + "/registrations.json";
+
+      /* ----------------------------------------------------------------------
+         2. DONOR REGISTRATION FORM SUBMISSION TO FIREBASE
+         ---------------------------------------------------------------------- */
+      const regForm = document.getElementById("donor-registration-form");
+      const submitBtn = document.getElementById("register-submit-btn");
+      const feedbackEl = document.getElementById("form-feedback");
+
+      const showFeedback = (message, isSuccess) => {
+        if (!feedbackEl) return;
+        feedbackEl.textContent = message;
+        feedbackEl.classList.remove("is-success", "is-error");
+        feedbackEl.classList.add(isSuccess ? "is-success" : "is-error");
+        feedbackEl.hidden = false;
+      };
+
+      if (regForm && submitBtn) {
+        regForm.addEventListener("submit", async (event) => {
+          event.preventDefault();
+
+          const nameInput = document.getElementById("donor-name");
+          const phoneInput = document.getElementById("donor-phone");
+          const bloodGroupInput = document.getElementById("donor-blood-group");
+          const locationInput = document.getElementById("donor-location");
+
+          const fullName = nameInput ? nameInput.value.trim() : "";
+          const phoneRaw = phoneInput ? phoneInput.value.trim() : "";
+          const digitsOnly = phoneRaw.replace(/\D/g, "");
+          const bloodGroup = bloodGroupInput ? bloodGroupInput.value : "Not Specified";
+          const location = locationInput ? locationInput.value : "Younus Colony";
+
+          if (fullName.length < 2) {
+            showFeedback("Please enter your full name to register.", false);
+            if (nameInput) nameInput.focus();
+            return;
+          }
+
+          if (digitsOnly.length < 10) {
+            showFeedback("Please enter a valid 10-digit mobile number.", false);
+            if (phoneInput) phoneInput.focus();
+            return;
+          }
+
+          submitBtn.disabled = true;
+          submitBtn.textContent = "REGISTERING...";
+          if (feedbackEl) feedbackEl.hidden = true;
+
+          const payload = {
+            name: fullName,
+            phone: phoneRaw,
+            bloodGroup: bloodGroup,
+            location: location,
+            registeredAt: new Date().toISOString()
+          };
+
+          try {
+            const response = await fetch(REGISTRATIONS_ENDPOINT, {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json"
+              },
+              body: JSON.stringify(payload)
+            });
+
+            if (!response.ok) {
+              throw new Error("Server returned status " + response.status);
+            }
+
+            regForm.reset();
+            showFeedback(
+              "Thank you, " + fullName + "! Your registration for " + location + " has been recorded for 20 December 2026.",
+              true
+            );
+          } catch (error) {
+            showFeedback(
+              "Could not complete registration right now. Please check your internet connection or call 9823277860.",
+              false
+            );
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.textContent = "CONFIRM MY ATTENDANCE";
+          }
+        });
+      }
+
+      /* ----------------------------------------------------------------------
+         3. IMAGE FALLBACK HANDLING
+         ---------------------------------------------------------------------- */
+      const watchImage = (img, onMissing, onLoaded) => {
+        if (!img) return;
+        const handleError = () => {
+          img.dataset.missing = "true";
+          img.hidden = true;
+          if (typeof onMissing === "function") onMissing();
+        };
+        const handleLoad = () => {
+          img.dataset.missing = "false";
+          img.hidden = false;
+          if (typeof onLoaded === "function") onLoaded();
+        };
+        img.addEventListener("error", handleError);
+        img.addEventListener("load", handleLoad);
+        if (img.complete) {
+          if (img.naturalWidth === 0) handleError();
+          else handleLoad();
+        }
+      };
+
+      const aboutLogoFallback = document.getElementById("about-logo-fallback");
+      const footerLogoBacking = document.getElementById("footer-logo-backing");
+      document.querySelectorAll("img[data-logo-img]").forEach((img) => {
+        watchImage(
+          img,
+          () => {
+            if (img.classList.contains("identity-logo") && aboutLogoFallback) aboutLogoFallback.hidden = false;
+            if (img.classList.contains("footer-logo") && footerLogoBacking) footerLogoBacking.hidden = true;
+          },
+          () => {
+            if (img.classList.contains("identity-logo") && aboutLogoFallback) aboutLogoFallback.hidden = true;
+            if (img.classList.contains("footer-logo") && footerLogoBacking) footerLogoBacking.hidden = false;
+          }
+        );
+      });
+
+      document.querySelectorAll("img[data-watch-img]").forEach((img) => {
+        const fallback = document.getElementById(img.dataset.watchImg);
+        watchImage(
+          img,
+          () => { if (fallback) fallback.hidden = false; },
+          () => { if (fallback) fallback.hidden = true; }
+        );
+      });
+
+      /* ----------------------------------------------------------------------
+         4. STICKY HEADER & RESPONSIVE MOBILE NAVIGATION
+         ---------------------------------------------------------------------- */
+      const header = document.getElementById("site-header");
+      if (header) {
+        const updateHeader = () => {
+          header.classList.toggle("is-scrolled", window.scrollY > 12);
+        };
+        window.addEventListener("scroll", updateHeader, { passive: true });
+        updateHeader();
+      }
+
+      const navToggle = document.getElementById("nav-toggle");
+      const navMenu = document.getElementById("nav-menu");
+
+      if (navToggle && navMenu) {
+        const closeMenu = () => {
+          navMenu.classList.remove("is-open");
+          navToggle.setAttribute("aria-expanded", "false");
+          navToggle.setAttribute("aria-label", "Open navigation menu");
+        };
+
+        navToggle.addEventListener("click", () => {
+          const isOpen = navMenu.classList.toggle("is-open");
+          navToggle.setAttribute("aria-expanded", String(isOpen));
+          navToggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+        });
+
+        navMenu.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", closeMenu);
+        });
+
+        document.addEventListener("click", (event) => {
+          if (navMenu.classList.contains("is-open") && header && !header.contains(event.target)) {
+            closeMenu();
+          }
+        });
+
+        document.addEventListener("keydown", (event) => {
+          if (event.key === "Escape" && navMenu.classList.contains("is-open")) {
+            closeMenu();
+            navToggle.focus();
+          }
+        });
+
+        window.addEventListener("resize", () => {
+          if (window.innerWidth > 960 && navMenu.classList.contains("is-open")) {
+            closeMenu();
+          }
+        });
+      }
+
+      /* ----------------------------------------------------------------------
+         5. SIMPLE IMAGE ZOOM LIGHTBOX
+         ---------------------------------------------------------------------- */
+      const lightbox = document.getElementById("image-lightbox");
+      const lightboxImg = document.getElementById("lightbox-image");
+      const lightboxClose = document.getElementById("lightbox-close");
+      let lastTrigger = null;
+
+      const closeLightbox = () => {
+        if (!lightbox || lightbox.hidden) return;
+        lightbox.hidden = true;
+        document.body.classList.remove("modal-open");
+        if (lastTrigger && typeof lastTrigger.focus === "function") lastTrigger.focus();
+      };
+
+      document.querySelectorAll("[data-zoom-src]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (!lightbox || !lightboxImg || !lightboxClose) return;
+          lastTrigger = btn;
+          lightboxImg.setAttribute("src", btn.dataset.zoomSrc || "");
+          lightboxImg.setAttribute("alt", btn.dataset.zoomAlt || "Enlarged poster");
+          lightbox.hidden = false;
+          document.body.classList.add("modal-open");
+          lightboxClose.focus();
+        });
+      });
+
+      if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
+      if (lightbox) {
+        lightbox.querySelectorAll("[data-close-lightbox]").forEach((el) => {
+          el.addEventListener("click", closeLightbox);
+        });
+      }
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && lightbox && !lightbox.hidden) closeLightbox();
+      });
+
+      /* ----------------------------------------------------------------------
+         6. REAL-TIME COUNTDOWN TO 20 DECEMBER 2026 (LOCAL TIME)
+         ---------------------------------------------------------------------- */
+      const eventStart = new Date(2026, 11, 20, 10, 0, 0).getTime();
+      const eventEnd = new Date(2026, 11, 20, 22, 0, 0).getTime();
+
+      const countdownGrid = document.getElementById("countdown-grid");
+      const countdownStatus = document.getElementById("countdown-status");
+      const countdownLabel = document.getElementById("countdown-label");
+      const elDays = document.getElementById("countdown-days");
+      const elHours = document.getElementById("countdown-hours");
+      const elMinutes = document.getElementById("countdown-minutes");
+      const elSeconds = document.getElementById("countdown-seconds");
+
+      let countdownTimerId = null;
+      const pad = (value) => String(Math.max(0, value)).padStart(2, "0");
+
+      const updateCountdown = () => {
+        if (!countdownGrid || !countdownStatus || !countdownLabel) return;
+        const now = Date.now();
+
+        if (now >= eventEnd) {
+          countdownGrid.hidden = true;
+          countdownLabel.textContent = "EVENT COMPLETED";
+          countdownStatus.hidden = false;
+          countdownStatus.textContent =
+            "The Blood Donation Camp on 20 December 2026 has concluded. Thank you to all donors and supporters.";
+          if (countdownTimerId !== null) {
+            clearInterval(countdownTimerId);
+            countdownTimerId = null;
+          }
+          return;
+        }
+
+        if (now >= eventStart) {
+          countdownGrid.hidden = true;
+          countdownLabel.textContent = "CAMP IN PROGRESS TODAY";
+          countdownStatus.hidden = false;
+          countdownStatus.textContent =
+            "The Blood Donation Camp is open today until 10:00 PM at Younus Colony and Education Expo.";
+          return;
+        }
+
+        const diffMs = Math.max(0, eventStart - now);
+        const totalSeconds = Math.floor(diffMs / 1000);
+        const days = Math.floor(totalSeconds / 86400);
+        const hours = Math.floor((totalSeconds % 86400) / 3600);
+        const minutes = Math.floor((totalSeconds % 3600) / 60);
+        const seconds = totalSeconds % 60;
+
+        countdownGrid.hidden = false;
+        countdownStatus.hidden = true;
+
+        if (elDays) elDays.textContent = pad(days);
+        if (elHours) elHours.textContent = pad(hours);
+        if (elMinutes) elMinutes.textContent = pad(minutes);
+        if (elSeconds) elSeconds.textContent = pad(seconds);
+      };
+
+      if (countdownGrid && elDays && elHours && elMinutes && elSeconds) {
+        updateCountdown();
+        countdownTimerId = window.setInterval(updateCountdown, 1000);
+      }
+
+      /* ----------------------------------------------------------------------
+         7. ACTIVE NAVIGATION HIGHLIGHTING
+         ---------------------------------------------------------------------- */
+      const navLinks = Array.from(document.querySelectorAll(".nav-link"));
+      const sections = navLinks
+        .map((link) => {
+          const id = link.getAttribute("href");
+          return id && id.startsWith("#") ? document.querySelector(id) : null;
+        })
+        .filter(Boolean);
+
+      if ("IntersectionObserver" in window && sections.length > 0) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) return;
+              const target = "#" + entry.target.id;
+              navLinks.forEach((link) => {
+                link.classList.toggle("active", link.getAttribute("href") === target);
+              });
+            });
+          },
+          { rootMargin: "-30% 0px -55% 0px", threshold: 0 }
+        );
+        sections.forEach((section) => observer.observe(section));
+      }
+    })();
+  </script>
+</body>
+</html>
